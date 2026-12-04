@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Accent overlays: applied on top of AppTheme, chosen in Settings (main color) -->
+<!-- Main color overlays: applied on top of AppTheme, chosen in Settings. Only brand tokens change -->
 <resources>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Arancio" parent="">
         <item name="colorPrimary">@color/accent_arancio_primary</item>
@@ -11,6 +11,8 @@
         <item name="colorOnPrimaryFixed">@color/accent_arancio_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_arancio_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_arancio_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_arancio_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_arancio_onBrandSolid</item>
     </style>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Viola" parent="">
         <item name="colorPrimary">@color/accent_viola_primary</item>
@@ -22,6 +24,8 @@
         <item name="colorOnPrimaryFixed">@color/accent_viola_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_viola_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_viola_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_viola_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_viola_onBrandSolid</item>
     </style>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Rosso" parent="">
         <item name="colorPrimary">@color/accent_rosso_primary</item>
@@ -33,6 +37,8 @@
         <item name="colorOnPrimaryFixed">@color/accent_rosso_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_rosso_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_rosso_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_rosso_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_rosso_onBrandSolid</item>
     </style>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Giallo" parent="">
         <item name="colorPrimary">@color/accent_giallo_primary</item>
@@ -44,6 +50,8 @@
         <item name="colorOnPrimaryFixed">@color/accent_giallo_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_giallo_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_giallo_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_giallo_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_giallo_onBrandSolid</item>
     </style>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Blu" parent="">
         <item name="colorPrimary">@color/accent_blu_primary</item>
@@ -55,6 +63,8 @@
         <item name="colorOnPrimaryFixed">@color/accent_blu_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_blu_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_blu_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_blu_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_blu_onBrandSolid</item>
     </style>
     <style name="ThemeOverlay.WebRadioDroid.Accent.Verde" parent="">
         <item name="colorPrimary">@color/accent_verde_primary</item>
@@ -66,5 +76,7 @@
         <item name="colorOnPrimaryFixed">@color/accent_verde_onPrimaryFixed</item>
         <item name="colorPrimaryFixedDim">@color/accent_verde_primaryFixedDim</item>
         <item name="colorOnPrimaryFixedVariant">@color/accent_verde_onPrimaryFixedVariant</item>
+        <item name="brandSolid">@color/accent_verde_brandSolid</item>
+        <item name="onBrandSolid">@color/accent_verde_onBrandSolid</item>
     </style>
 </resources>

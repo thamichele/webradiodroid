@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- text and icons on the solid (primary) button: never a hard coded white -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:alpha="0.6" android:color="?attr/onBrandSolid" android:state_enabled="false" />
+    <item android:color="?attr/onBrandSolid" />
+</selector>

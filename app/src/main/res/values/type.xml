@@ -1,70 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Arancio UI type scale: Material 3 sizes, JetBrains Mono (titles 500-600, body 400) -->
-<resources>
+<!-- Arancio UI type scale (scale 1.25): system sans-serif, line heights in sp so they grow with the text -->
+<resources xmlns:tools="http://schemas.android.com/tools">
     <style name="TextAppearance.WebRadioDroid.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">48sp</item>
+        <item name="lineHeight">53sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">53sp</item>
         <item name="android:letterSpacing">-0.02</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">38sp</item>
+        <item name="lineHeight">44sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">44sp</item>
         <item name="android:letterSpacing">-0.02</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">30sp</item>
+        <item name="lineHeight">36sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">36sp</item>
         <item name="android:letterSpacing">-0.02</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">30sp</item>
+        <item name="lineHeight">36sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">36sp</item>
         <item name="android:letterSpacing">-0.02</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:letterSpacing">-0.02</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">24sp</item>
+        <item name="lineHeight">30sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">30sp</item>
+        <item name="android:letterSpacing">-0.01</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_headline</item>
-        <item name="android:letterSpacing">-0.02</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">20sp</item>
+        <item name="lineHeight">25sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">25sp</item>
+        <item name="android:letterSpacing">-0.01</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">20sp</item>
+        <item name="lineHeight">25sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">25sp</item>
+        <item name="android:letterSpacing">-0.01</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">16sp</item>
+        <item name="lineHeight">22sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">22sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">14sp</item>
+        <item name="lineHeight">20sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">20sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
-        <item name="fontFamily">@font/jetbrains_mono</item>
-        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textFontWeight" tools:targetApi="28">400</item>
+        <item name="android:textSize">16sp</item>
+        <item name="lineHeight">25sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">25sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
-        <item name="fontFamily">@font/jetbrains_mono</item>
-        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textFontWeight" tools:targetApi="28">400</item>
+        <item name="android:textSize">14sp</item>
+        <item name="lineHeight">21sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">21sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.BodySmall" parent="TextAppearance.Material3.BodySmall">
-        <item name="fontFamily">@font/jetbrains_mono</item>
-        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textFontWeight" tools:targetApi="28">400</item>
+        <item name="android:textSize">12sp</item>
+        <item name="lineHeight">17sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">17sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">15sp</item>
+        <item name="lineHeight">18sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">18sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">600</item>
+        <item name="android:textSize">13sp</item>
+        <item name="lineHeight">16sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">16sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
     <style name="TextAppearance.WebRadioDroid.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
-        <item name="fontFamily">@font/jetbrains_mono_title</item>
-        <item name="android:fontFamily">@font/jetbrains_mono_title</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textFontWeight" tools:targetApi="28">500</item>
+        <item name="android:textSize">12sp</item>
+        <item name="lineHeight">17sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">17sp</item>
+        <item name="android:letterSpacing">0</item>
     </style>
 </resources>

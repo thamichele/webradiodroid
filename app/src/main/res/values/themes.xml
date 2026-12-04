@@ -66,12 +66,12 @@
 
     <style name="FullscreenPlayerImage" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">12dp</item>
+        <item name="cornerSize">20dp</item>
     </style>
 
     <style name="StationImage" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">12dp</item>
+        <item name="cornerSize">14dp</item>
     </style>
 
     <style name="Circle" parent="">

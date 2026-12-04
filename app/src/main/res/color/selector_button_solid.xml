@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fill of the solid (primary) button: brand solid, faded when disabled -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:alpha="0.45" android:color="?attr/brandSolid" android:state_enabled="false" />
+    <item android:color="?attr/brandSolid" />
+</selector>
