@@ -1,0 +1,236 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "WebRadioDroid"
+    },
+    "description": {
+      "en-US": "Repository F-Droid personale di WebRadioDroid, la webradio per telefono e Android Auto"
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "7898101bfff702b3ab6e427d2ecfbe518eefc2818ad47b2db07499bc185d9522",
+        "size": 23753
+      }
+    },
+    "address": "https://raw.githubusercontent.com/thamichele/webradiodroid/fdroid/repo",
+    "timestamp": 1796394995000,
+    "categories": {
+      "Internet": {
+        "name": {
+          "en-US": "Internet"
+        }
+      },
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia"
+        }
+      }
+    }
+  },
+  "packages": {
+    "io.github.thamichele.webradiodroid": {
+      "metadata": {
+        "added": 1796394991000,
+        "categories": [
+          "Multimedia",
+          "Internet"
+        ],
+        "changelog": "https://github.com/thamichele/webradiodroid/releases",
+        "issueTracker": "https://github.com/thamichele/webradiodroid/issues",
+        "lastUpdated": 1796394991000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/thamichele/webradiodroid",
+        "webSite": "https://github.com/thamichele/webradiodroid",
+        "authorName": "Michele",
+        "name": {
+          "en-US": "WebRadioDroid"
+        },
+        "summary": {
+          "en-US": "Webradio per telefono e Android Auto, con loghi automatici e tema arancione"
+        },
+        "description": {
+          "en-US": "Ascolta le tue webradio dal telefono e in auto con Android Auto. WebRadioDroid nasce da Transistor\n(Y20K, licenza MIT) e aggiunge loghi delle stazioni in Android Auto, preferiti, nomi personalizzati\ne un timer di spegnimento più comodo.\n\nFunzioni principali:\n* ricerca delle stazioni nell'archivio radio-browser.info oppure aggiunta di un link di streaming\n* loghi delle stazioni cercati in automatico sul web quando mancano\n* tieni premuto su una stazione per fissarla in cima ai preferiti o darle un nome a tuo piacere\n* timer di spegnimento con scelta rapida della durata: allo scadere l'app si chiude del tutto, per risparmiare batteria\n* notifica con barra di avanzamento per ogni brano e cambio stazione con i tasti avanti e indietro\n* tema arancione\n\nNessuna pubblicità e nessun tracciamento."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/io.github.thamichele.webradiodroid/en-US/icon_5g4oFnJ0gfF2mnPNxL_XViwVaSakwvlqnziZwmELsdk=.png",
+            "sha256": "e60e2816727481f1769a73cdc4bfd7562c156926a4c2f96a9f3899c2610bb1d9",
+            "size": 15438
+          }
+        },
+        "preferredSigner": "6f57e29c9299491823e19da5e688175f622ae14a404b7fbb2f429042214005b0"
+      },
+      "versions": {
+        "8757e86dc9a1a918aeb65443462fdec170f3934221c8312ef22e8aa9a3ad571d": {
+          "added": 1796394991000,
+          "file": {
+            "name": "/WebRadioDroid-2.4.0.apk",
+            "sha256": "8757e86dc9a1a918aeb65443462fdec170f3934221c8312ef22e8aa9a3ad571d",
+            "size": 3606735
+          },
+          "manifest": {
+            "versionName": "2.4.0",
+            "versionCode": 2204000,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "6f57e29c9299491823e19da5e688175f622ae14a404b7fbb2f429042214005b0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "androidx.car.app.MEDIA_TEMPLATES"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "io.github.thamichele.webradiodroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "bbcce3036fe9c612759c020a990aa72548ff5d080409e55feec93d331675c127": {
+          "added": 1796394991000,
+          "file": {
+            "name": "/WebRadioDroid-2.3.0.apk",
+            "sha256": "bbcce3036fe9c612759c020a990aa72548ff5d080409e55feec93d331675c127",
+            "size": 4256410
+          },
+          "manifest": {
+            "versionName": "2.3.0",
+            "versionCode": 2203000,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "6f57e29c9299491823e19da5e688175f622ae14a404b7fbb2f429042214005b0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "androidx.car.app.MEDIA_TEMPLATES"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "io.github.thamichele.webradiodroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "4036494e1675f7f49298211480fa633805bd82aa1334c6a9b4259428a738d364": {
+          "added": 1796394991000,
+          "file": {
+            "name": "/WebRadioDroid-2.2.0.apk",
+            "sha256": "4036494e1675f7f49298211480fa633805bd82aa1334c6a9b4259428a738d364",
+            "size": 4254222
+          },
+          "manifest": {
+            "versionName": "2.2.0",
+            "versionCode": 2202000,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "6f57e29c9299491823e19da5e688175f622ae14a404b7fbb2f429042214005b0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "androidx.car.app.MEDIA_TEMPLATES"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "io.github.thamichele.webradiodroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
