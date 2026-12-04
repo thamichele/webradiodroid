@@ -449,7 +449,7 @@ function createWindow () {
     minHeight: 520,
     title: 'WebRadioDroid',
     icon: path.join(__dirname, 'assets', 'icon.png'),
-    backgroundColor: nativeTheme.shouldUseDarkColors ? '#1C1B1A' : '#F6F4EF',
+    backgroundColor: nativeTheme.shouldUseDarkColors ? '#12100F' : '#FDFBFA',
     autoHideMenuBar: true,
     show: false,
     webPreferences: {

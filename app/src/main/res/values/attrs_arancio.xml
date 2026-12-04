@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arancio UI brand tokens that Material has no role for:
+         brandSolid = fill of the solid (primary) button, onBrandSolid = text and icons on it.
+         They do not change between light and dark. -->
+    <attr name="brandSolid" format="color" />
+    <attr name="onBrandSolid" format="color" />
+</resources>

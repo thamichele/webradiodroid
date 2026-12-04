@@ -15,7 +15,7 @@
                 <path
                     android:name="path"
                     android:pathData="M 280 280 L 680 280 L 680 680 L 280 680 L 280 280 M 320 320 L 320 640 L 640 640 L 640 320 L 320 320"
-                    android:fillColor="?attr/colorOnPrimary" />
+                    android:fillColor="?attr/onBrandSolid" />
             </group>
         </vector>
     </aapt:attr>

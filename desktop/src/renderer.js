@@ -106,7 +106,7 @@ const visualizer = (() => {
     const barWidth = slot * 0.6
     const peakHeight = Math.max(2 * ratio, barWidth / 2.5)
     const usable = height - peakHeight * 2
-    g.fillStyle = getComputedStyle(canvas).getPropertyValue('--primary').trim() || '#D96D00'
+    g.fillStyle = getComputedStyle(canvas).getPropertyValue('--primary').trim() || '#d63a05'
     let moving = false
     for (let i = 0; i < BANDS; i++) {
       const target = bands ? RESTING + bands[i] * (1 - RESTING) : RESTING
